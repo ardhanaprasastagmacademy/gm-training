@@ -94,7 +94,7 @@ const articleSchema = {
 const postBody = item.body || "";
 const faqs: { question: string; answer: string }[] = [];
 const faqSectionMatch = postBody.match(
-  /## (?:Pertanyaan yang Sering Ditanyakan \(FAQ\)|FAQ)[^\r\n]*\r?\n([\s\S]*?)(?=\r?\n## |$)/i
+  /## (?:Pertanyaan yang Sering (?:Ditanyakan|Diajukan)|FAQ)[^\r\n]*\r?\n([\s\S]*?)(?=\r?\n## |$)/i
 );
 if (faqSectionMatch) {
   const sectionText = faqSectionMatch[1];
