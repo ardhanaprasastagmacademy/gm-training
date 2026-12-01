@@ -4,7 +4,7 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
 
-  <!-- Halaman Utama (Beranda) -->
+  <!-- Halaman Utama & Statis -->
   <url>
     <loc>https://maganginformatika.web.id/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -20,7 +20,6 @@
     </image:image>
   </url>
 
-  <!-- Halaman Program Utama -->
   <url>
     <loc>https://maganginformatika.web.id/program/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -54,7 +53,6 @@
     </image:image>
   </url>
 
-  <!-- Alur dan Prosedur Pendaftaran -->
   <url>
     <loc>https://maganginformatika.web.id/alur-pendaftaran/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -94,187 +92,13 @@
     <priority>0.85</priority>
   </url>
 
-  <!-- Blog & Artikel Edukasi -->
   <url>
     <loc>https://maganginformatika.web.id/blog/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
 
-        <url>
-    <loc>https://maganginformatika.web.id/blog/pkl-jurusan-rpl-malang-materi-web-development/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Mentoring-siswa-PKL-RPL-menganalisis-kode-program.webp</image:loc>
-      <image:title>Mentoring kode siswa PKL di Gemilang Training</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-RPL-menguji-tampilan-web-responsif-di-ponsel.webp</image:loc>
-      <image:title>Siswa PKL RPL menguji web di Gemilang Training</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/tempat-pkl-smk-malang-panduan-memilih-mitra-industri/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Pembimbing-industri-mendampingi-siswa-PKL-SMK.webp</image:loc>
-      <image:title>Pembimbing mendampingi siswa PKL di Gemilang Training</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-SMK-berkolaborasi-mengerjakan-desain-dan-pemrograman.webp</image:loc>
-      <image:title>Siswa PKL SMK berkolaborasi di Gemilang Training</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/tempat-pkl-tkj-malang-kompetensi-teknologi-digital/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-TKJ-belajar-pengelolaan-server.webp</image:loc>
-      <image:title>Siswa PKL TKJ belajar server di Gemilang Training</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-TKJ-mengonfigurasi-jaringan.webp</image:loc>
-      <image:title>Siswa PKL TKJ mengonfigurasi jaringan di Gemilang Training</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/syarat-pkl-dan-magang-malang/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Dua-siswa-SMK-menyiapkan-dokumen-pendaftaran-PKL.webp</image:loc>
-      <image:title>Siswa SMK menyiapkan dokumen pendaftaran PKL PixxelPro</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Mahasiswa-mengisi-formulir-magang-online.webp</image:loc>
-      <image:title>Mahasiswa mengisi formulir pendaftaran magang online PixxelPro</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://maganginformatika.web.id/blog/tempat-pkl-smk-malang-raya-2027/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/tempat-pkl-smk-malang-raya.webp</image:loc>
-      <image:title>Siswa SMK mengerjakan proyek PKL bersama mentor di Malang</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/tempat-pkl-smk-malang-raya-2.webp</image:loc>
-      <image:title>Sesi mentoring peserta PKL di Gemilang Training</image:title>
-    </image:image>
-  </url>
-<url>
-    <loc>https://maganginformatika.web.id/blog/perbedaan-pkl-prakerin-internship-magang-mahasiswa/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/perbedaan-pkl-prakerin-internship-magang.webp</image:loc>
-      <image:title>Perbandingan PKL, prakerin, internship, dan magang mahasiswa</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/tabel-perbedaan-pkl-magang.webp</image:loc>
-      <image:title>Tabel perbedaan PKL SMK dan magang mahasiswa</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/cara-mencari-lowongan-magang-malang/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Diskusi-peserta-PKL.webp</image:loc>
-      <image:title>Peserta magang PixxelPro mengerjakan proyek dan berdiskusi</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/peserta-PKL-di-Pixxel-Pro.webp</image:loc>
-      <image:title>Peserta PKL PixxelPro berdiskusi menunjuk layar laptop</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/10-hal-penting-sebelum-memilih-tempat-magang-di-malang/</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Mahasiswa-berdiskusi-membandingkan-tempat-magang.webp</image:loc>
-      <image:title>10 Hal Penting Sebelum Memilih Tempat Magang di Malang</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/Mahasiswi-magang-mencatat-arahan-pembimbing.webp</image:loc>
-      <image:title>Mahasiswi magang mencatat arahan pembimbing di tempat magang</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/orientasi-onboarding-peserta-magang-industri/</loc>
-    <lastmod>2026-10-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-5.webp</image:loc>
-      <image:title>Pembekalan Budaya Kerja dan Keselamatan Industri bagi Peserta Baru</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-3.webp</image:loc>
-      <image:title>Suasana Kolaborasi dan Diskusi Proyek Kerja Tim Peserta Magang</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/panduan-lengkap-menyiapkan-cv-magang-smk/</loc>
-    <lastmod>2026-10-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-1.webp</image:loc>
-      <image:title>Panduan Lengkap Menyusun CV Magang untuk Siswa SMK dan Mahasiswa Pemula</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/pembukaan-pendaftaran-batch-1-2026/</loc>
-    <lastmod>2026-10-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-4.webp</image:loc>
-      <image:title>Pendaftaran Program Magang Batch 1 Tahun Akademik 2026 Resmi Dibuka</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/tips-sukses-wawancara-magang-mitra-industri/</loc>
-    <lastmod>2026-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-2.webp</image:loc>
-      <image:title>5 Kunci Sukses Menghadapi Wawancara Magang di Perusahaan Mitra</image:title>
-    </image:image>
-  </url>
-
-  <!-- Saluran Warta Berita -->
-
-
-
-
-
-
-
-
-  <!-- Kemitraan dan Institusi Pendidikan -->
   <url>
     <loc>https://maganginformatika.web.id/mitra/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -296,7 +120,6 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Dokumentasi dan Profil Lembaga -->
   <url>
     <loc>https://maganginformatika.web.id/galeri/</loc>
     <lastmod>2026-11-20</lastmod>
@@ -392,172 +215,577 @@
     <priority>0.5</priority>
   </url>
 
+  <!-- ========================================== -->
+  <!-- ARTIKEL BLOG & EDUKASI MAGANG              -->
+  <!-- ========================================== -->
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/tempat-magang-teknik-informatika-malang/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://maganginformatika.web.id/blog/belajar-seo-on-page-google-search-console-saat-magang/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/seo-on-page-vibe-coding-magang.webp</image:loc>
+      <image:title>Belajar SEO On-Page dan Google Search Console Saat Magang</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/seo-on-page-google-docx-di-magang.webp</image:loc>
+      <image:title>Catatan checklist judul, deskripsi, dan heading untuk praktik SEO</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/pkl-bdp-malang-belajar-digital-marketing/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://maganginformatika.web.id/blog/program-pkl-magang-digital-marketing-malang/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/magang-digital-marketing-malang-siswa-membantu-siswa.webp</image:loc>
+      <image:title>Program PKL dan Magang Digital Marketing di Malang</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/magang-digital-marketing-malang-bekerja-di-kantor.webp</image:loc>
+      <image:title>Tim peserta magang mengerjakan konten dan meninjau hasil kerja dalam review mingguan</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/rekomendasi-tempat-pkl-dkv-malang-desain-grafis-ui-ux/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://maganginformatika.web.id/blog/jurusan-magang-pariwisata/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/jurusan-magang-pariwisata-1.webp</image:loc>
+      <image:title>Jurusan Apa yang Cocok untuk Program Praktik Pariwisata Outbound?</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/jurusan-magang-pariwisata-2.webp</image:loc>
+      <image:title>Siswa SMK pariwisata berlatih greeting menyambut tamu di meja penerimaan</image:title>
+    </image:image>
   </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/magang-pariwisata-malang/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/magang-pariwisata-malang-1.webp</image:loc>
+      <image:title>Magang Pariwisata di Malang Raya: Peran, Durasi, dan Cara Daftar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/magang-pariwisata-malang-2.webp</image:loc>
+      <image:title>Peserta menyusun rundown acara outbound bersama tim lapangan</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/cara-daftar-magang-informatika/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/cara-daftar-magang-informatika-1.webp</image:loc>
+      <image:title>Cara Daftar Magang Informatika di Gemilang Training, 8 Tahapan dari Daftar sampai Penempatan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/cara-daftar-magang-informatika-2.webp</image:loc>
+      <image:title>Berkas pendaftaran PKL berupa CV dan surat pengantar di atas meja</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/checklist-guru-mitra-pkl/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Memilih-Mitra-PKL-1.webp</image:loc>
+      <image:title>Checklist Guru Memilih Mitra PKL, Mengurus MoU, Jurnal, dan Penilaian</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Memilih-Mitra-PKL-2.webp</image:loc>
+      <image:title>Peserta PKL mengelola database di Gemilang Training.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/magang-seo-specialist-digital-business-analytics/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Magang-SEO-Specialist-1.webp</image:loc>
+      <image:title>Magang SEO Specialist & Digital Business Analytics: GA4, Search Console, dan SEO On-Page</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Magang-SEO-Specialist-2.webp</image:loc>
+      <image:title>Peserta magang SEO mengolah data di Gemilang Training.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/bimbingan-mentor-magang/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/bimbingan-mentor-magang-gemilang-training.webp</image:loc>
+      <image:title>Bimbingan Mentor Saat Magang di Gemilang Training: Apa yang Terjadi Setiap Minggu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/ritme-mingguan-bimbingan-mentor-magang-it.webp</image:loc>
+      <image:title>Siklus bimbingan mingguan magang IT dari arahan tugas sampai evaluasi</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/penilaian-sertifikat-magang/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/penilaian-sertifikat-magang-bersertifikat-informatika.webp</image:loc>
+      <image:title>Penilaian dan Sertifikat Magang: Apa yang Dinilai dan Apa yang Didapat Peserta</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/aspek-penilaian-pkl-magang-it-malang.webp</image:loc>
+      <image:title>Peserta magang IT mempresentasikan hasil proyek di depan mentor untuk dinilai</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/magang-gratis-atau-berbayar/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/pkl-tanpa-biaya-malang-gemilang-training.webp</image:loc>
+      <image:title>Magang Gratis atau Berbayar? Cara Menilai Biaya dan Menghindari Pungutan Tersembunyi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/kebijakan-biaya-magang-it-tanpa-pungutan.webp</image:loc>
+      <image:title>Siswa SMK dan mahasiswa mengerjakan tugas praktik menggunakan laptop di ruang kerja bersama mentor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/studi-kasus-radar-kediri/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/portofolio-magang-informatika-radar-kediri.webp</image:loc>
+      <image:title>Studi Kasus: Kemitraan Jurnalistik dan Portal Media Digital Bersama Radar Kediri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/kegiatan-magang-portal-media-cms-seo.webp</image:loc>
+      <image:title>Mahasiswa peserta magang mengerjakan pengaturan CMS dan penulisan artikel SEO di ruang kerja kantor</image:title>
+    </image:image>
+  </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/kegiatan-pkl-rpl/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/kegiatan-pkl-rpl-siswa-smk-gemilang-training.webp</image:loc>
+      <image:title>Kegiatan PKL RPL: Apa yang Dikerjakan Siswa Setiap Minggu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/logbook-dan-tugas-pendukung-pkl-rpl.webp</image:loc>
+      <image:title>Siswa PKL mengisi logbook di samping laptop di meja kerja kantor</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/contoh-tugas-harian-pkl-rpl/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/contoh-tugas-pkl-rpl-siswa-smk-malang.webp</image:loc>
+      <image:title>Contoh Tugas Harian Siswa PKL RPL di Tempat Magang IT</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/alur-tugas-harian-pkl-rpl-di-kantor.webp</image:loc>
+      <image:title>Siswa PKL RPL mencatat progres tugas harian di buku catatan di samping laptop</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/ide-proyek-pkl-rpl/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/ide-proyek-pkl-rpl-web-sederhana.webp</image:loc>
+      <image:title>Ide Proyek PKL RPL: Web Sederhana yang Realistis Dikerjakan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/dokumentasi-proyek-pkl-rpl-github.webp</image:loc>
+      <image:title>Siswa SMK RPL merapikan struktur proyek web dan catatan dokumentasi di laptop</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/persiapan-hari-pertama-pkl/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/persiapan-hari-pertama-pkl-tempat-it.webp</image:loc>
+      <image:title>Persiapan Hari Pertama PKL di Tempat IT: Checklist untuk Siswa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/checklist-perlengkapan-hari-pertama-pkl-rpl.webp</image:loc>
+      <image:title>Meja kerja rapi berisi laptop terbuka, buku catatan kosong, pulpen, dan map dokumen milik siswa PKL</image:title>
+    </image:image>
   </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/contoh-tugas-harian-pkl-rpl/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/ide-proyek-pkl-rpl/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/persiapan-hari-pertama-pkl/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/persyaratan-pkl-rpl/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Persyaratan-PKL-Jurusan-RPL-dan-Skill-Dasar-1.webp</image:loc>
+      <image:title>Persyaratan PKL Jurusan RPL dan Skill Dasar yang Perlu Disiapkan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Persyaratan-PKL-Jurusan-RPL-dan-Skill-Dasar-2.webp</image:loc>
+      <image:title>Siswa menyiapkan berkas persyaratan PKL di Gemilang Training</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/skill-dasar-rpl-sebelum-pkl/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Skill-Dasar-Siswa-RPL-Sebelum-PKL-HTML-CSS-dan-Logika-Pemrograman-1.webp</image:loc>
+      <image:title>Skill Dasar Siswa RPL Sebelum PKL: HTML, CSS, dan Logika Pemrograman</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Skill-Dasar-Siswa-RPL-Sebelum-PKL-HTML-CSS-dan-Logika-Pemrograman-2.webp</image:loc>
+      <image:title>Catatan logika pemrograman dan laptop PKL Gemilang Training</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/dokumen-pkl-siswa-smk/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Dokumen-yang-Perlu-Disiapkan-Siswa-SMK-untuk-PKL-1.webp</image:loc>
+      <image:title>Dokumen yang Perlu Disiapkan Siswa SMK untuk PKL</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Dokumen-yang-Perlu-Disiapkan-Siswa-SMK-untuk-PKL-2.webp</image:loc>
+      <image:title>Guru menandatangani dokumen PKL siswa untuk Gemilang Training</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/cv-pkl-siswa-smk-rpl/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/CV-untuk-PKL-Siswa-SMK-RPL-Contoh-Isi-dan-Kesalahan-Umum-1.webp</image:loc>
+      <image:title>CV untuk PKL Siswa SMK RPL: Contoh Isi dan Kesalahan Umum</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/CV-untuk-PKL-Siswa-SMK-RPL-Contoh-Isi-dan-Kesalahan-Umum-2.webp</image:loc>
+      <image:title>Siswa RPL membuat CV PKL untuk Gemilang Training</image:title>
+    </image:image>
   </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/magang-pariwisata-malang/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/jurusan-magang-pariwisata/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/cara-daftar-magang-informatika/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maganginformatika.web.id/blog/checklist-guru-mitra-pkl/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/magang-mahasiswa-sistem-informasi-malang/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/magang-mahasiswa-sistem-informasi-malang.webp</image:loc>
+      <image:title>Magang Mahasiswa Sistem Informasi di Malang: Data Analytics, SEO, dan Web</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/audit-seo-web-analytics-mahasiswa-malang.webp</image:loc>
+      <image:title>Praktik audit teknis website dan pemantauan grafik analitik pencarian pada layar laptop bersama mentor praktisi.</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/contoh-jurnal-harian-pkl-smk/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/contoh-jurnal-harian-pkl-smk.webp</image:loc>
+      <image:title>Contoh Jurnal Harian PKL SMK: Cara Menulis Kegiatan dan Laporan Magang</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/alur-menulis-jurnal-harian-pkl.webp</image:loc>
+      <image:title>Alur menulis jurnal harian PKL dari mencatat kegiatan harian hingga mendapatkan paraf pembimbing industri.</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/tempat-pkl-multimedia-malang-content-creation-video-desain-digital/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-Multimedia-mengedit-video-di-kantor.webp</image:loc>
+      <image:title>Tempat PKL Multimedia di Malang Content Creation, Video, dan Desain Digital</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-Multimedia-melakukan-pengambilan-gambar.webp</image:loc>
+      <image:title>Siswa PKL Multimedia melakukan pengambilan gambar di Gemilang Training Malang.</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/rekomendasi-tempat-magang-mahasiswa-malang/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/rekomendasi-tempat-magang-mahasiswa-malang.webp</image:loc>
+      <image:title>Rekomendasi Tempat Magang Mahasiswa di Malang untuk Persiapan Karier</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/mentoring-proyek-magang-mahasiswa-malang.webp</image:loc>
+      <image:title>Sesi bimbingan proyek website dan analitik digital untuk mahasiswa magang di Malang bersama mentor praktisi.</image:title>
+    </image:image>
   </url>
+
   <url>
     <loc>https://maganginformatika.web.id/blog/durasi-pkl-smk-6-bulan-hingga-1-tahun/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/durasi-pkl-smk-6-bulan-1-tahun.webp</image:loc>
+      <image:title>Berapa Lama PKL SMK? Panduan Durasi 6 Bulan hingga 1 Tahun</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/linimasa-pkl-smk.webp</image:loc>
+      <image:title>Linimasa kegiatan PKL SMK dari orientasi hingga evaluasi</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/bimbingan-mentor-magang/</loc>
+    <loc>https://maganginformatika.web.id/blog/rekomendasi-tempat-pkl-dkv-malang-desain-grafis-ui-ux/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-DKV-merancang-UI_UX-menggunakan-Figma.webp</image:loc>
+      <image:title>Rekomendasi Tempat PKL DKV di Malang Desain Grafis dan UI/UX</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Pembimbing-mereview-hasil-desain-branding-siswa-PKL-DKV.webp</image:loc>
+      <image:title>Pembimbing industri mereview hasil perancangan branding dan aset visual siswa PKL DKV di Gemilang Training Malang.</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/penilaian-sertifikat-magang/</loc>
+    <loc>https://maganginformatika.web.id/blog/pkl-bdp-malang-belajar-digital-marketing/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/pkl-bdp-malang-digital-marketing.webp</image:loc>
+      <image:title>PKL BDP di Malang: Belajar Digital Marketing dan Pemasaran Online</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/peta-bidang-digital-marketing-pkl-bdp.webp</image:loc>
+      <image:title>Peta bidang digital marketing yang dipelajari siswa PKL BDP di Gemilang Training Malang.</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/magang-gratis-atau-berbayar/</loc>
+    <loc>https://maganginformatika.web.id/blog/tempat-magang-teknik-informatika-malang/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/tempat-magang-teknik-informatika-malang.webp</image:loc>
+      <image:title>Tempat Magang Teknik Informatika di Malang: Pengembangan Website dan Teknologi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/praktik-web-development-mahasiswa-malang.webp</image:loc>
+      <image:title>Sesi peninjauan kode pemrograman website pada laptop dalam program magang IT di Malang bersama mentor praktisi.</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/studi-kasus-radar-kediri/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://maganginformatika.web.id/blog/pkl-jurusan-rpl-malang-materi-web-development/</loc>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Mentoring-siswa-PKL-RPL-menganalisis-kode-program.webp</image:loc>
+      <image:title>PKL Jurusan RPL di Malang dan Materi Web Development, Coding, dan Proyek</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-RPL-menguji-tampilan-web-responsif-di-ponsel.webp</image:loc>
+      <image:title>PKL Jurusan RPL di Malang dan Materi Web Development, Coding, dan Proyek</image:title>
+    </image:image>
   </url>
+
   <url>
-    <loc>https://maganginformatika.web.id/blog/magang-seo-specialist-digital-business-analytics/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://maganginformatika.web.id/blog/tempat-pkl-smk-malang-panduan-memilih-mitra-industri/</loc>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Pembimbing-industri-mendampingi-siswa-PKL-SMK.webp</image:loc>
+      <image:title>Tempat PKL SMK di Malang: Panduan Memilih Mitra Industri yang Tepat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-SMK-berkolaborasi-mengerjakan-desain-dan-pemrograman.webp</image:loc>
+      <image:title>Siswa PKL SMK berkolaborasi di Gemilang Training.</image:title>
+    </image:image>
   </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/tempat-pkl-tkj-malang-kompetensi-teknologi-digital/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-TKJ-belajar-pengelolaan-server.webp</image:loc>
+      <image:title>Tempat PKL TKJ di Malang Kompetensi Teknologi Digital</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Siswa-PKL-TKJ-mengonfigurasi-jaringan.webp</image:loc>
+      <image:title>Siswa PKL TKJ mengonfigurasi jaringan di Gemilang Training.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/syarat-pkl-dan-magang-malang/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Dua-siswa-SMK-menyiapkan-dokumen-pendaftaran-PKL.webp</image:loc>
+      <image:title>Persyaratan Dokumen PKL SMK dan Magang Mahasiswa yang Harus Disiapkan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Mahasiswa-mengisi-formulir-magang-online.webp</image:loc>
+      <image:title>Persyaratan Dokumen PKL SMK dan Magang Mahasiswa yang Harus Disiapkan</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/tempat-pkl-smk-malang-raya-2027/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/tempat-pkl-smk-malang-raya.webp</image:loc>
+      <image:title>Tempat PKL Malang 2027: Panduan Lengkap untuk Siswa SMK</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/tempat-pkl-smk-malang-raya-2.webp</image:loc>
+      <image:title>Tempat PKL Malang 2027: Panduan Lengkap untuk Siswa SMK</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/perbedaan-pkl-prakerin-internship-magang-mahasiswa/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/perbedaan-pkl-prakerin-internship-magang.webp</image:loc>
+      <image:title>Perbedaan PKL, Prakerin, Internship & Magang Mahasiswa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/tabel-perbedaan-pkl-magang.webp</image:loc>
+      <image:title>Tabel perbandingan ringkas perbedaan PKL SMK, prakerin, internship, dan magang mahasiswa.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/cara-mencari-lowongan-magang-malang/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Diskusi-peserta-PKL.webp</image:loc>
+      <image:title>Cara Mencari Lowongan Magang di Malang yang Terpercaya</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/peserta-PKL-di-Pixxel-Pro.webp</image:loc>
+      <image:title>Peserta PKL PixxelPro berdiskusi menunjuk layar laptop saat menyelesaikan studi kasus industri.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/10-hal-penting-sebelum-memilih-tempat-magang-di-malang/</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Mahasiswa-berdiskusi-membandingkan-tempat-magang.webp</image:loc>
+      <image:title>10 Hal Penting Sebelum Memilih Tempat Magang di Malang</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Mahasiswi-magang-mencatat-arahan-pembimbing.webp</image:loc>
+      <image:title>Bimbingan terstruktur dan arahan langsung dari mentor praktisi menjadi faktor penentu kualitas pengalaman magang di Malang.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/orientasi-onboarding-peserta-magang-industri/</loc>
+    <lastmod>2026-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-5.webp</image:loc>
+      <image:title>Pembekalan Budaya Kerja dan Keselamatan Industri bagi Peserta Baru</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/tips-sukses-wawancara-magang-mitra-industri/</loc>
+    <lastmod>2026-10-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-2.webp</image:loc>
+      <image:title>5 Kunci Sukses Menghadapi Wawancara Magang di Perusahaan Mitra</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/panduan-lengkap-menyiapkan-cv-magang-smk/</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-1.webp</image:loc>
+      <image:title>Panduan Lengkap Menyusun CV Magang untuk Siswa SMK dan Mahasiswa Pemula</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/pembukaan-pendaftaran-batch-1-2026/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/galeri/galeri-4.webp</image:loc>
+      <image:title>Pendaftaran Program Magang Batch 1 Tahun Akademik 2026/2027 Resmi Dibuka</image:title>
+    </image:image>
+  </url>
+
 </urlset>

@@ -89,6 +89,58 @@ const articleSchema = {
     "@id": `${siteConfig.url}/blog/${item.id}/`,
   },
 };
+
+// Extract FAQs for AEO & Google FAQPage Schema
+const postBody = item.body || "";
+const faqs: { question: string; answer: string }[] = [];
+const faqSectionMatch = postBody.match(
+  /## (?:Pertanyaan yang Sering Ditanyakan \(FAQ\)|FAQ)[^\r\n]*\r?\n([\s\S]*?)(?=\r?\n## |$)/i
+);
+if (faqSectionMatch) {
+  const sectionText = faqSectionMatch[1];
+  const h3Matches = [
+    ...sectionText.matchAll(/### ([^\r\n]+)\r?\n([\s\S]*?)(?=\r?\n### |$)/g),
+  ];
+  if (h3Matches.length > 0) {
+    for (const m of h3Matches) {
+      faqs.push({
+        question: m[1].trim(),
+        answer: m[2].replace(/\r?\n+/g, " ").trim(),
+      });
+    }
+  } else {
+    const listMatches = [
+      ...sectionText.matchAll(
+        /[*+-]\s+\*\*([^*]+)\*\*:?\s*([^\r\n]+(?:\r?\n(?![*+-]\s+\*\*)[^\r\n]+)*)/g
+      ),
+    ];
+    for (const m of listMatches) {
+      faqs.push({
+        question: m[1].trim(),
+        answer: m[2].replace(/\r?\n+/g, " ").trim(),
+      });
+    }
+  }
+}
+
+const faqSchema =
+  faqs.length > 0
+    ? {
+        "@type": "FAQPage",
+        mainEntity: faqs.map((f) => ({
+          "@type": "Question",
+          name: f.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: f.answer,
+          },
+        })),
+      }
+    : null;
+
+const pageSchema = {
+  "@graph": [articleSchema, ...(faqSchema ? [faqSchema] : [])],
+};
 ---
 
 <BaseLayout
@@ -99,7 +151,7 @@ const articleSchema = {
   ogImage={articleImageUrl}
   publishedTime={data.tanggal.toISOString()}
   modifiedTime={data.tanggal.toISOString()}
-  schema={articleSchema}
+  schema={pageSchema}
 >
   <article class="pt-24 md:pt-28 pb-10 md:pb-16 bg-[#F8F9FA] text-gray-900 border-t border-gray-200/80">
     <div class="max-w-[76rem] mx-auto px-4 sm:px-6 lg:px-8">
