@@ -94,7 +94,7 @@
 
   <url>
     <loc>https://maganginformatika.web.id/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -218,6 +218,96 @@
   <!-- ========================================== -->
   <!-- ARTIKEL BLOG & EDUKASI MAGANG              -->
   <!-- ========================================== -->
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/format-lembar-penilaian-pkl/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/format-lembar-penilaian-pkl-1.webp</image:loc>
+      <image:title>Format Lembar Penilaian PKL dari Tempat PKL ke Sekolah</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/format-lembar-penilaian-pkl-2.webp</image:loc>
+      <image:title>Isi format lembar penilaian PKL berupa identitas, aspek penilaian, dan catatan pembimbing di atas meja</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/ukk-rpl-dan-pkl/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/ukk-rpl-dan-pkl-1.webp</image:loc>
+      <image:title>Siswa SMK Pahami UKK RPL dan Hubungannya dengan PKL!</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/ukk-rpl-dan-pkl-2.webp</image:loc>
+      <image:title>Dua orang mengamati layar laptop, ilustrasi UKK RPL dan hubungannya dengan PKL</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/profil-kriteria-mentor-magang/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/profil-kriteria-mentor-magang-1.webp</image:loc>
+      <image:title>Profil dan Kriteria Mentor Magang IT di Gemilang Training</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/profil-kriteria-mentor-magang-2.webp</image:loc>
+      <image:title>Mentor memeriksa hasil proyek yang sudah live sambil mengisi lembar penilaian</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/bimbingan-mentor-magang/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/bimbingan-mentor-magang-1.webp</image:loc>
+      <image:title>Bimbingan Mentor 1 on 1 Saat Magang, Apa yang Terjadi Setiap Minggu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/bimbingan-mentor-magang-2.webp</image:loc>
+      <image:title>Siswa SMK berdiskusi target mingguan dengan mentor di depan papan tulis</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/cara-memilih-tempat-magang-informatika/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Cara-Memilih-Tempat-Magang-Informatika-yang-Tepat-1.webp</image:loc>
+      <image:title>Cara Memilih Tempat Magang Informatika yang Tepat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Cara-Memilih-Tempat-Magang-Informatika-yang-Tepat-2.webp</image:loc>
+      <image:title>Mahasiswa memilih tempat magang informatika di Gemilang Training</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://maganginformatika.web.id/blog/hal-yang-perlu-diketahui-siswa-rpl-sebelum-praktik-industri/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Hal-yang-Perlu-Diketahui-Siswa-RPL-Sebelum-Praktik-Industri-1.webp</image:loc>
+      <image:title>Hal yang Perlu Diketahui Siswa RPL Sebelum Praktik Industri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://maganginformatika.web.id/images/blog/Hal-yang-Perlu-Diketahui-Siswa-RPL-Sebelum-Praktik-Industri-2.webp</image:loc>
+      <image:title>Siswa RPL mengerjakan tugas magang di Gemilang Training</image:title>
+    </image:image>
+  </url>
 
   <url>
     <loc>https://maganginformatika.web.id/blog/magang-3-bulan-atau-6-bulan-mahasiswa/</loc>
@@ -411,21 +501,6 @@
     <image:image>
       <image:loc>https://maganginformatika.web.id/images/blog/Magang-SEO-Specialist-2.webp</image:loc>
       <image:title>Peserta magang SEO mengolah data di Gemilang Training.</image:title>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://maganginformatika.web.id/blog/bimbingan-mentor-magang/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/bimbingan-mentor-magang-gemilang-training.webp</image:loc>
-      <image:title>Bimbingan Mentor Saat Magang di Gemilang Training: Apa yang Terjadi Setiap Minggu</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://maganginformatika.web.id/images/blog/ritme-mingguan-bimbingan-mentor-magang-it.webp</image:loc>
-      <image:title>Siklus bimbingan mingguan magang IT dari arahan tugas sampai evaluasi</image:title>
     </image:image>
   </url>
 

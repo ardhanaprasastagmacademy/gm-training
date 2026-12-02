@@ -49,7 +49,7 @@ const staticPages = [
   { loc: 'https://maganginformatika.web.id/pendaftaran/form/', lastmod: '2026-11-20', changefreq: 'daily', priority: '0.85' },
   { loc: 'https://maganginformatika.web.id/daftar/', lastmod: '2026-11-20', changefreq: 'daily', priority: '0.85' },
   { loc: 'https://maganginformatika.web.id/daftar/form/', lastmod: '2026-11-20', changefreq: 'daily', priority: '0.85' },
-  { loc: 'https://maganginformatika.web.id/blog/', lastmod: '2026-11-30', changefreq: 'daily', priority: '0.9' },
+  { loc: 'https://maganginformatika.web.id/blog/', lastmod: '2026-12-01', changefreq: 'daily', priority: '0.9' },
   { loc: 'https://maganginformatika.web.id/mitra/', lastmod: '2026-11-20', changefreq: 'weekly', priority: '0.8' },
   { loc: 'https://maganginformatika.web.id/untuk-sekolah-kampus/', lastmod: '2026-11-20', changefreq: 'weekly', priority: '0.8' },
   { loc: 'https://maganginformatika.web.id/untuk-mitra/', lastmod: '2026-11-20', changefreq: 'weekly', priority: '0.8' },
