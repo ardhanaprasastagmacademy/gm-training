@@ -75,13 +75,22 @@ const staticPages = [
   { loc: 'https://maganginformatika.web.id/syarat-ketentuan/', lastmod: '2026-11-20', changefreq: 'monthly', priority: '0.5' }
 ];
 
+function escapeXml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset\n  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"\n>\n\n  <!-- Halaman Utama & Statis -->\n`;
 
 for (const p of staticPages) {
-  xml += `  <url>\n    <loc>${p.loc}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n`;
+  xml += `  <url>\n    <loc>${escapeXml(p.loc)}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n`;
   if (p.images && p.images.length > 0) {
     for (const img of p.images) {
-      xml += `    <image:image>\n      <image:loc>${img.loc}</image:loc>\n      <image:title>${img.title}</image:title>\n    </image:image>\n`;
+      xml += `    <image:image>\n      <image:loc>${escapeXml(img.loc)}</image:loc>\n      <image:title>${escapeXml(img.title)}</image:title>\n    </image:image>\n`;
     }
   }
   xml += `  </url>\n\n`;
@@ -90,14 +99,14 @@ for (const p of staticPages) {
 xml += `  <!-- ========================================== -->\n  <!-- ARTIKEL BLOG & EDUKASI MAGANG              -->\n  <!-- ========================================== -->\n\n`;
 
 for (const a of articles) {
-  xml += `  <url>\n    <loc>https://maganginformatika.web.id/blog/${a.slug}/</loc>\n    <lastmod>${a.lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n`;
+  xml += `  <url>\n    <loc>${escapeXml(`https://maganginformatika.web.id/blog/${a.slug}/`)}</loc>\n    <lastmod>${a.lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n`;
   if (a.gambar) {
     const fullImg = a.gambar.startsWith('http') ? a.gambar : `https://maganginformatika.web.id${a.gambar}`;
-    xml += `    <image:image>\n      <image:loc>${fullImg}</image:loc>\n      <image:title>${a.judul}</image:title>\n    </image:image>\n`;
+    xml += `    <image:image>\n      <image:loc>${escapeXml(fullImg)}</image:loc>\n      <image:title>${escapeXml(a.judul)}</image:title>\n    </image:image>\n`;
   }
   if (a.gambarKedua) {
     const fullImg2 = a.gambarKedua.startsWith('http') ? a.gambarKedua : `https://maganginformatika.web.id${a.gambarKedua}`;
-    xml += `    <image:image>\n      <image:loc>${fullImg2}</image:loc>\n      <image:title>${a.captionKedua || a.judul}</image:title>\n    </image:image>\n`;
+    xml += `    <image:image>\n      <image:loc>${escapeXml(fullImg2)}</image:loc>\n      <image:title>${escapeXml(a.captionKedua || a.judul)}</image:title>\n    </image:image>\n`;
   }
   xml += `  </url>\n\n`;
 }
