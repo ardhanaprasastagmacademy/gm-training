@@ -98,27 +98,41 @@ const faqSectionMatch = postBody.match(
 );
 if (faqSectionMatch) {
   const sectionText = faqSectionMatch[1];
-  const h3Matches = [
-    ...sectionText.matchAll(/### ([^\r\n]+)\r?\n([\s\S]*?)(?=\r?\n### |$)/g),
+  const detailsMatches = [
+    ...sectionText.matchAll(
+      /<details[^>]*>\s*<summary[^>]*>\s*<span>([\s\S]*?)<\/span>[\s\S]*?<\/summary>\s*<div[^>]*>([\s\S]*?)<\/div>\s*<\/details>/gi
+    ),
   ];
-  if (h3Matches.length > 0) {
-    for (const m of h3Matches) {
+  if (detailsMatches.length > 0) {
+    for (const m of detailsMatches) {
       faqs.push({
-        question: m[1].trim(),
-        answer: m[2].replace(/\r?\n+/g, " ").trim(),
+        question: m[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(),
+        answer: m[2].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(),
       });
     }
   } else {
-    const listMatches = [
-      ...sectionText.matchAll(
-        /[*+-]\s+\*\*([^*]+)\*\*:?\s*([^\r\n]+(?:\r?\n(?![*+-]\s+\*\*)[^\r\n]+)*)/g
-      ),
+    const h3Matches = [
+      ...sectionText.matchAll(/### ([^\r\n]+)\r?\n([\s\S]*?)(?=\r?\n### |$)/g),
     ];
-    for (const m of listMatches) {
-      faqs.push({
-        question: m[1].trim(),
-        answer: m[2].replace(/\r?\n+/g, " ").trim(),
-      });
+    if (h3Matches.length > 0) {
+      for (const m of h3Matches) {
+        faqs.push({
+          question: m[1].trim(),
+          answer: m[2].replace(/\r?\n+/g, " ").trim(),
+        });
+      }
+    } else {
+      const listMatches = [
+        ...sectionText.matchAll(
+          /[*+-]\s+\*\*([^*]+)\*\*:?\s*([^\r\n]+(?:\r?\n(?![*+-]\s+\*\*)[^\r\n]+)*)/g
+        ),
+      ];
+      for (const m of listMatches) {
+        faqs.push({
+          question: m[1].trim(),
+          answer: m[2].replace(/\r?\n+/g, " ").trim(),
+        });
+      }
     }
   }
 }
